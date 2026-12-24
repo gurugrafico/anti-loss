@@ -15,7 +15,7 @@ Anti-Loss es una app para Android que te avisa cuando te alejas de tu teléfono.
 | 🔁 **Se apaga sola** | Al volver junto al teléfono, la alarma se detiene sin tocar nada |
 | 🧠 **Sin falsas alarmas** | Ignora los cortes breves de Bluetooth (menos de 10 s, configurable) |
 | 🔋 **Siempre activa** | Sigue vigilando con la pantalla apagada y vuelve a arrancar sola al reiniciar el teléfono |
-| 🔒 **Privada** | Sin internet, sin cuentas y sin anuncios. Nada sale de tu teléfono |
+| 🔒 **Privada** | Sin cuentas y sin anuncios. Tu historial y tus ajustes se quedan en tu teléfono |
 
 ## Dispositivos probados
 
@@ -42,11 +42,13 @@ Requisitos: Android 10 o superior y un reloj o pulsera que se mantenga conectado
 
 ## Privacidad
 
-Lee la [política de privacidad](POLITICA_DE_PRIVACIDAD.md). En resumen: la app no tiene acceso a internet y todo se queda en tu teléfono.
+Lee la [política de privacidad](POLITICA_DE_PRIVACIDAD.md). En resumen: tus datos se quedan en tu teléfono. Sólo Google Play se conecta a internet, para gestionar la compra opcional de Anti-Loss Pro.
+
+Las [condiciones del servicio](https://gurugrafico.com/anti-loss/terminos/) están en gurugrafico.com.
 
 ## Contacto
 
-¿Dudas, ideas o un dispositivo que no funciona? Abre un [*issue*](../../issues).
+¿Dudas, ideas o un dispositivo que no funciona? Escribe a hola@gurugrafico.com o abre un [*issue*](../../issues).
 
 ---
 

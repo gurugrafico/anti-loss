@@ -8,14 +8,14 @@
 ## 2. Primera configuración (unos 5 minutos)
 
 1. Abre Anti-Loss y pulsa **Conceder permisos** (Dispositivos cercanos y Notificaciones).
-2. En **Reloj vigilado**, tu reloj aparece solo si está conectado. Si no, pulsa **Elegir reloj emparejado** y búscalo en la lista (puede aparecer como "sin emparejar (BLE)").
-3. Pulsa **Iniciar vigilancia**. Verás una notificación fija: "ANTI-LOSS vigilando el reloj".
-4. Si el Panel lo pide, pulsa **Permitir pantalla completa** y **Permitir mostrar sobre otras apps**. Así verás la pantalla roja de alarma aunque estés usando otra app.
-5. Pulsa **Probar alarma** para escuchar cómo suena y pulsa **DETENER ALARMA**.
+2. En **Su reloj o pulsera**, tu reloj aparece solo si está conectado. Si no, pulsa **Elegir reloj** y búscalo en la lista (puede aparecer como "sin emparejar (BLE)").
+3. Pulsa **Iniciar vigilancia**. El círculo se enciende en verde y verás una notificación fija mientras vigila.
+4. Si Inicio lo pide, pulsa **Permitir pantalla completa** y **Permitir mostrar encima**. Así verás la pantalla roja de alarma aunque estés usando otra app.
+5. Pulsa **Probar alarma** para escuchar cómo suena y pulsa **Detener alarma**.
 
 ## 3. Activar el aviso en el reloj
 
-1. En Anti-Loss → **Alertas** → activa **"Avisar al reloj al alejarme"**.
+1. En Anti-Loss → **Alertas** → activa **"Vibrar cuando me aleje"**. Es parte de Anti-Loss Pro (compra única); la prueba del paso 3 es gratis.
 2. En la app de tu reloj, activa las notificaciones de Anti-Loss. En Mi Fitness: tu dispositivo → **Notificaciones de aplicaciones** → **Anti-Loss**.
 3. Vuelve a Anti-Loss → Alertas → **Probar aviso en el reloj**. Tu reloj debe vibrar con "¡Vuelve por tu celular!".
 
@@ -24,7 +24,7 @@ Si no vibra, revisa que las notificaciones de la app del reloj estén activadas 
 ## 4. Ajustar a tu reloj (si avisa muy tarde o muy pronto)
 
 - **Pulseras y relojes Bluetooth LE** (como la Mi Smart Band 6): suelen funcionar con los valores por defecto.
-- **Relojes con Bluetooth Clásico** (como el Redmi Watch 5 Active): ve a **Calibración**, deja el teléfono quieto y mide a la distancia a la que quieras el primer aviso. Usa el valor medido como umbral de "señal débil".
+- **Relojes con Bluetooth Clásico** (como el Redmi Watch 5 Active): ve a **Ajustes › Avanzado › Calibración**, deja el teléfono quieto y mide a la distancia a la que quieras el primer aviso. Usa el valor medido como umbral de "señal débil".
 - En **Alertas** puedes cambiar cada cuántos segundos se repite el aviso y cuánto esperar antes de que suene la alarma.
 
 ## 5. Ajustes del teléfono para que no se cierre
@@ -59,6 +59,6 @@ Busca en los ajustes de la app opciones como "Inicio automático", "Ejecución e
 |---|---|
 | El reloj no aparece | Abre la app del reloj para que se conecte y vuelve a Anti-Loss |
 | La alarma no sonó tras un tiempo con la pantalla apagada | Revisa los ajustes del punto 5 |
-| El reloj no vibra al alejarme | Comprueba el punto 3 y que "Avisar al reloj al alejarme" esté activado |
-| Sale una notificación flotante en vez de la pantalla roja | Permite "Mostrar sobre otras apps" desde el Panel |
-| Suena cuando el reloj sigue cerca | Sube "Esperar antes de alarmar" en Alertas (por ejemplo, a 15 s) |
+| El reloj no vibra al alejarme | Comprueba el punto 3 y que "Vibrar cuando me aleje" esté activado |
+| Sale una notificación flotante en vez de la pantalla roja | Permite "Mostrar encima" desde Inicio |
+| Suena cuando el reloj sigue cerca | Sube "Esperar antes de sonar" en Alertas (por ejemplo, a 15 s) |
