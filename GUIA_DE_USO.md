@@ -16,7 +16,7 @@
 ## 3. Activar el aviso en el reloj
 
 1. En Anti-Loss → **Alertas** → activa **"Vibrar cuando me aleje"**. Es parte de Anti-Loss Pro (compra única); la prueba del paso 3 es gratis.
-2. En la app de tu reloj, activa las notificaciones de Anti-Loss. En Mi Fitness: tu dispositivo → **Notificaciones de aplicaciones** → **Anti-Loss**.
+2. En la app de tu reloj, activa las notificaciones de Anti-Loss. En Mi Fitness: tu dispositivo → **Notificaciones de aplicaciones** → **Anti-Loss**. En Zepp: **Perfil** → tu dispositivo → **Notificaciones y recordatorios** → **Alertas de apps** → **Anti-Loss**. En la app, **Ajustes → Guía de uso** muestra los pasos de las demás (Zepp Life, Galaxy Wearable, Huawei Health, Garmin Connect, Fitbit, Wear OS).
 3. Vuelve a Anti-Loss → Alertas → **Probar aviso en el reloj**. Tu reloj debe vibrar con "¡Vuelve por tu celular!".
 
 Si no vibra, revisa que las notificaciones de la app del reloj estén activadas y que no esté en modo No molestar.
